@@ -1,0 +1,125 @@
+{
+  "username": "hungvu25",
+  "headerName": "HUNG VU",
+  "fullName": "Vu Truong Hung",
+  "role": "Unity & C# Game Developer · Final-year IT Student @ UTH",
+  "location": "Ho Chi Minh City, Vietnam",
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "bgThreshold": 226
+  },
+  "excludeLanguageRepos": [],
+  "about": [
+    {
+      "date": "today",
+      "message": "feat: building 2D/2.5D Unity 6 games & decoupled pure-C# simulations"
+    },
+    {
+      "date": "this week",
+      "message": "test: expanding Car Match puzzle stages & 401 automated NUnit tests"
+    },
+    {
+      "date": "2026",
+      "message": "ship: Crowns of an Unwritten World v5 — 137 pure-C# files, 0 Unity refs"
+    },
+    {
+      "date": "2024",
+      "message": "init: shipped Void Seeker WebGL on Itch.io & started B.Sc. IT @ UTH"
+    }
+  ],
+  "stack": [
+    { "name": "Unity", "slug": "unity" },
+    { "name": "C#", "slug": "csharp" },
+    { "name": ".NET", "slug": "dotnet" },
+    { "name": "C++", "slug": "cplusplus" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "Python", "slug": "python" },
+    { "name": "Three.js", "slug": "threedotjs" },
+    { "name": "React", "slug": "react" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "Redis", "slug": "redis" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "Blender", "slug": "blender" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" }
+  ],
+  "projects": [
+    {
+      "name": "Crowns of an Unwritten World",
+      "url": "https://hungvu25.github.io/#work",
+      "description": "Autonomous 2D civilization & RTS sandbox with a 137-file pure-C# core and 401 NUnit tests.",
+      "language": "C#",
+      "tags": ["unity-6", "pure-csharp", "simulation"]
+    },
+    {
+      "name": "Car-Match",
+      "url": "https://github.com/hungvu25/Car-Match",
+      "description": "2.5D space-fleet match-3 puzzle game in Unity 6 with path-blocking mechanics across 5 stages.",
+      "language": "C#",
+      "tags": ["unity-6", "2.5d-puzzle", "webgl"]
+    },
+    {
+      "name": "Void Seeker",
+      "url": "https://hungvu.itch.io/void-seaker",
+      "description": "Retro 2D top-down roguelike survival shooter with wave spawning, ammo scarcity and pooling.",
+      "language": "C#",
+      "tags": ["unity", "pixel-art", "itch-io"]
+    },
+    {
+      "name": "hungvu25.github.io",
+      "url": "https://github.com/hungvu25/hungvu25.github.io",
+      "description": "Bilingual game developer portfolio handcrafted with plain HTML, CSS, JS and interactive galleries.",
+      "language": "HTML",
+      "tags": ["portfolio", "i18n", "vanilla-js"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Itch.io",
+      "handle": "hungvu.itch.io",
+      "slug": "itchdotio",
+      "url": "https://hungvu.itch.io"
+    },
+    {
+      "name": "GitHub",
+      "handle": "@hungvu25",
+      "slug": "github",
+      "url": "https://github.com/hungvu25"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "in/hungvu25",
+      "slug": "linkedin",
+      "url": "https://www.linkedin.com/in/hungvu25"
+    },
+    {
+      "name": "Email",
+      "handle": "vhung9958@gmail.com",
+      "slug": "gmail",
+      "url": "mailto:vhung9958@gmail.com"
+    }
+  ],
+  "colours": {
+    "accent": "#8B5CF6",
+    "light": {
+      "card": "#FAF7FF",
+      "cardAlt": "#F4EEFF",
+      "border": "#E2D6F8",
+      "text": "#160D29",
+      "secondary": "#6A5A88",
+      "squares": ["#EDE6FA", "#D4C2FC", "#AC87FA", "#8B5CF6", "#5B21B6"],
+      "portrait": ["#E4D8FD", "#CCB5FC", "#B18EFA", "#8B5CF6", "#733AED", "#5B21B6", "#390F7A"]
+    },
+    "dark": {
+      "card": "#0D0916",
+      "cardAlt": "#130D21",
+      "border": "#261B3D",
+      "text": "#F6F2FF",
+      "secondary": "#9B8CB8",
+      "squares": ["#1B132D", "#3B1D70", "#6D28D9", "#8B5CF6", "#C495FD"],
+      "portrait": ["#271645", "#3D1E70", "#5B27A6", "#7C3AED", "#9669FA", "#BA98FD", "#E2D9FE"]
+    }
+  }
+}
