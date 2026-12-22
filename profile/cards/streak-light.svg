@@ -76,7 +76,7 @@
       <rect x="9" y="9" width="7" height="7" rx="1.8" fill="#D4C2FC"/>
       <text x="26" y="13" class="mono" font-size="13" font-weight="700" letter-spacing="1.2" fill="#160D29">CONTRIBUTION STREAK</text>
     </g>
-    <text x="1248" y="37" text-anchor="end" class="mono" font-size="12" fill="#6A5A88">Dec 21 – Dec 21, 2026</text>
+    <text x="1248" y="37" text-anchor="end" class="mono" font-size="12" fill="#6A5A88">Dec 21 – Dec 22, 2026</text>
   
     <line x1="32" y1="54" x2="1248" y2="54" stroke="#E2D6F8" stroke-width="1"/>
 
@@ -459,6 +459,7 @@
 <rect x="786.8" y="180.8" width="11.5" height="11.5" rx="2.5" fill="#EDE6FA" class="sq d25"/>
 <rect x="801.6" y="92.0" width="11.5" height="11.5" rx="2.5" fill="#EDE6FA" class="sq d26"/>
 <rect x="801.6" y="106.8" width="11.5" height="11.5" rx="2.5" fill="#AC87FA" class="sq d26"/>
+<rect x="801.6" y="121.6" width="11.5" height="11.5" rx="2.5" fill="#EDE6FA" class="sq d26"/>
 
     <g transform="translate(32, 217.60000000000002)" class="fs d22">
       <rect x="0" y="-10" width="11" height="11" rx="2.5" fill="#6D28D9" stroke="#F3E8FF" stroke-width="0.9"/>
